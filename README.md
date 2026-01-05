@@ -3,19 +3,19 @@ Image Steganography using LSB technique implemented in C.
 
 ---------------------------------------------------------------
 ✨ Key Features
--> Hides secret files inside BMP images.
--> Extracts hidden data without image distortion.
--> Uses LSB technique for minimal visual change.
--> Command-Line based interface.
--> No external libraries used.
--> Pure binary file operation.
+1. Hides secret files inside BMP images.
+2. Extracts hidden data without image distortion.
+3. Uses LSB technique for minimal visual change.
+4. Command-Line based interface.
+5. No external libraries used.
+6. Pure binary file operation.
 
 ---------------------------------------------------------------
 🛠️ Technologies Used
--> Language :- C.
--> Compiler :- GCC.
--> Image format :- BMP.
--> Concepts :- Bitwise operations, File I/O.
+1. Language :- C.
+2. Compiler :- GCC.
+3. Image format :- BMP.
+4. Concepts :- Bitwise operations, File I/O.
 
 ---------------------------------------------------------------
 ⚙️ How it works
@@ -30,9 +30,9 @@ Image Steganography using LSB technique implemented in C.
 
 ----------------------------------------------------------------
 📌 Applications
--> Secure data transmission.
--> Digital watermarking.
--> Copyright protection.
--> Forensic data hiding.
+1. Secure data transmission.
+2. Digital watermarking.
+3. Copyright protection.
+4. Forensic data hiding.
 
 -----------------------------------------------------------------
