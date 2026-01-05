@@ -1,0 +1,7 @@
+Name : Elhar Deen R
+Date : 15 - 12 - 2025
+Description : Program to encode a secret message into image file and decode that image file
+Sample input for encoding : ./a.out -e beautiful.bmp secret.txt stego.bmp
+Sample input for decoding : ./a.out -d stego.bmp output.c
+Sample output for encoding : Stego.bmp image is created which contains encode secret message
+Sample output for decoding : Output file is created which contains decode message from stego.bmp image file
